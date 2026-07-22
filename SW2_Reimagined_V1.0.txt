@@ -1,0 +1,69 @@
+===========================================================================
+Primary purpose         : Singleplayer Campaign
+===========================================================================
+Title                   : SW2_Reimagined_V1.0
+Filename                : SW2_Reimagined_V1.0.swf
+Release date            : 22 July 2026
+Author                  : MAG
+Email Address           : [Redacted]
+Other Files By Author   : https://www.moddb.com/games/doom-ii/downloads/mpnreimagined
+
+Description             : A full Stick War 2 campaign overhaul with custom level 
+			  controllers, Stick Empires stats, and rebalanced progression. 
+			  Features double upgrade points, Rage by default, unlockable 
+			  CrossbowFire, instant ability availability upon purchase, buffed 
+			  garrison heal rate, difficulty-scaling AI abilities (Tower Spawn, 
+			  Giant Grow), and increased center tower resources.
+
+Additional Credits to   : Jason Whitham / Brock White / Crazy Jay Games 
+			  (Original Stick War 2 Creators)
+                          JPEXS Flash Decompiler development team
+			  EnemyChaosTeamAi/EnemyGoodTeamAi code: AsePlayer     
+
+===========================================================================
+* What is included *
+
+Campaign Levels         : 14
+New Sounds              : No
+New Music               : No
+New Graphics / Sprites  : No
+ActionScript 3 Scripts  : Yes
+Custom Units / Spells   : No
+Other files required    : Adobe Flash Player Standalone (or compatible SWF player)
+
+
+* Play Information *
+
+Game                    : Stick War 2: Order Empire
+Campaign Levels #       : Level 1 to Level 14
+Single Player           : Campaign Mode
+Cooperative             : No
+Difficulty Settings     : Yes (Normal, Hard, Insane)
+
+
+* Construction *
+
+Base                    : Modified Original SWF
+Build Time              : 1 month
+Editor(s) used          : JPEXS Free Flash Decompiler (FFDEC)
+May Not Run With        : Older Ruffle builds (AS3 support issues)
+Tested With             : Adobe Flash Player 32 Standalone
+
+
+* Copyright / Permissions *
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License. To view a
+copy of this license, visit http://creativecommons.org/licenses/by-nc-nd/4.0/
+
+You are free to copy and redistribute the material in any medium or format.
+If you do so, you must give appropriate credit, provide a link to the
+license, and indicate if changes were made. You may not use the material for
+commercial purposes. If you remix, transform, or build upon the material,
+you may not distribute the modified material.
+
+Stick War 2 is the intellectual property of Crazy Jay Games / Brock White.
+
+* Where to get the file that this text file describes *
+
+Web sites: https://www.moddb.com/members/mag2/downloads
